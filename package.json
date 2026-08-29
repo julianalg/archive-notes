@@ -1,7 +1,7 @@
 {
-	"name": "obsidian-sample-plugin",
+	"name": "archive-notes",
 	"version": "1.0.0",
-	"description": "This is a sample plugin for Obsidian (https://obsidian.md)",
+	"description": "Obsidian plugin that archives a note's contents to a dated copy, blanks the original, and moves it to a designated folder.",
 	"main": "main.js",
 	"type": "module",
 	"scripts": {
